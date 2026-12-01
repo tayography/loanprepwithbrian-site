@@ -1,18 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
   <title id="title">Loan Prep With Brian</title>
-  <desc id="desc">A loan preparation worksheet beside the Loan Prep With Brian logo.</desc>
+  <desc id="desc">A loan preparation worksheet beside the Loan Prep With Brian wordmark.</desc>
 
   <rect width="1200" height="630" fill="#f3f0e7"/>
   <rect x="0" width="14" height="630" fill="#a44b3c"/>
   <g transform="translate(70 60)">
-    <g transform="scale(.82)">
-      <path d="M15 7h47l19 19v63H15z" fill="#244750"/>
-      <path d="M62 7v19h19z" fill="#a44b3c"/>
-      <path d="M24 73h48" stroke="#f3f0e7" stroke-width="2" stroke-linecap="round" opacity=".72"/>
-      <text x="48" y="59" fill="#fffdf8" font-family="Georgia,serif" font-size="30" font-weight="700" text-anchor="middle" letter-spacing="-2">LPB</text>
-    </g>
-    <text x="88" y="34" fill="#17272d" font-family="Georgia,serif" font-size="37">Loan Prep</text>
-    <text x="91" y="63" fill="#a44b3c" font-family="Arial,sans-serif" font-size="18" font-weight="700">with Brian</text>
+    <text x="0" y="34" fill="#17272d" font-family="Georgia,serif" font-size="37">Loan Prep</text>
+    <text x="3" y="63" fill="#a44b3c" font-family="Arial,sans-serif" font-size="18" font-weight="700">with Brian</text>
   </g>
   <text x="70" y="230" fill="#17272d" font-family="Georgia,serif" font-size="62">
     <tspan x="70" dy="0">A clearer start before</tspan>
