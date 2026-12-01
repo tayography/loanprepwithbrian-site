@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080">
+  <rect width="1080" height="1080" rx="540" fill="#244750"/>
+  <g transform="translate(255 170) scale(5.95)">
+    <path d="M15 7h47l19 19v63H15z" fill="#fffdf8"/>
+    <path d="M62 7v19h19z" fill="#a44b3c"/>
+    <path d="M24 73h48" stroke="#345e69" stroke-width="2" stroke-linecap="round" opacity=".68"/>
+    <text x="48" y="59" fill="#244750" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" text-anchor="middle" letter-spacing="-2">LPB</text>
+  </g>
+</svg>
